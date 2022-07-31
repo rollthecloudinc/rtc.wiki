@@ -1,4 +1,4 @@
-At roll the cloud we are all about things that roll. From wind mills to moving forward is how we roll. Rolling with sustainable technology innovations for prolonged environmental longevity and global balance. Our area of focus is the lesser publicized polluter the world wide web. We are on a mission to build a sustainable web that runs on green energy and less of it rolling back the clock preserving mother earth for generations to come.
+At roll the cloud we are all about things that roll. From wind mills to moving forward is how we roll. Rolling with sustainable technology innovations for prolonged environmental longevity and global balance. Our area of focus is the lesser publicized polluter the world wide web. We are on a mission to build a sustainable web that runs on green energy and less of it knocking down carbon rolling back the clock preserving mother earth for generations to come.
 
 Other ideas:
 
