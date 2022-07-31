@@ -1,1 +1,1 @@
-At roll the cloud we are all about things that roll. From wind mills to moving forward is how we roll.
+At roll the cloud we are all about things that roll. From wind mills to moving forward is how we roll. Seeking out the best alternative technology to lower the impact websites have on the environment.
