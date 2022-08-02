@@ -6,3 +6,7 @@ Knock down (bowling ball and pins)
 strike fear in hearts of enemeis and competitors getting on the side humanity and global prosperity
 
 <img width="553" alt="Screen Shot 2022-07-31 at 2 00 49 PM" src="https://user-images.githubusercontent.com/73197190/182039360-0dbed1ec-cbd5-4561-b46d-c191425c0078.png">
+
+* fun
+* inviting
+* sharp
