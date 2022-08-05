@@ -4,4 +4,4 @@ We have rolled back the difficulties and costs of relational databases rolling w
 
 We roll with cloud vendors that have industry leading sustainability policies moving in the direction of powering their data centers with alternative environment friendly clean energy. Our own policy is to build software that limits impact on the environment. Our environmental policy is at the core of everything we do and is our key informant of the enterprise architecture described above. We have a complete understanding of our entire system boundaries enabling use to provide truly accurate web generated carbon emissions reporting across the entire enterprise.
 
-We invite you to roll with us to roll the back the clock not from tweets, gluing yourself to priceless works of art, or blocking traffic but active, healthy positive change through building the web back better for all humanity to prosper and strive.
+We invite you to roll with us to roll the back the clock on climate change.
