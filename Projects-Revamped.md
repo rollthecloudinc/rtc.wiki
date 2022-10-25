@@ -1,4 +1,4 @@
 * HEDGE
-* Emissionless
-* NG-Druid
+* Climate Warrior
+* Druid
 * Carbonfreed
