@@ -1,4 +1,4 @@
 * HEDGE
 * Emissionless
-* Druid
+* NG-Druid
 * Carbonfreed
