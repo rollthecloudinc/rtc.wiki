@@ -11,4 +11,6 @@ https://rollthecloud/initiatives
 
 ## Druid
 
+<img width="156" alt="Screen Shot 2022-06-13 at 1 30 58 AM" src="https://user-images.githubusercontent.com/73197190/173286068-e2fbdcab-d4f5-48a5-b95e-4e8460432777.png">
+
 ## Carbonfreed
