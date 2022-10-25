@@ -1,4 +1,4 @@
-https://rollthecloud/initiatives
+https://rtc.ink/initiatives
 
 * HEDGE
 * Climate Warrior
