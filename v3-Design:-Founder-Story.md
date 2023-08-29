@@ -1,0 +1,7 @@
+In the realm of software engineering and cloud computing, few have been as instrumental in driving sustainable change as Todd Zmijewski, the seasoned professional and passionate founder of ROLL THE CLOUD INC. His journey began with a simple, yet profound vision: to harness the power of technology to create a more sustainable world.
+
+Armed with an extensive background in software engineering and a deep understanding of cloud technology, Todd began to bridge the gap between the digital world and the urgent call for climate action. This lead to the development of ClimateAware.eco, a groundbreaking initiative that not only reduces the carbon footprint of cloud computing but also shines a light on the unseen environmental impact of our everyday online activities.
+
+Under Todd's dynamic leadership, ROLL THE CLOUD INC. evolved into more than just a platform that optimizes the efficiency of cloud-based services. It became a beacon of awareness, illuminating the path towards digital sustainability.
+
+However, for Todd, this is merely the prologue to a much larger narrative. He remains committed to pushing the boundaries of the tech industry, propelling the conversation on digital sustainability, and exploring uncharted territories of innovation. He envisions a future where the cloud rolls towards a greener tomorrow, and he's inviting each of us to join him on this transformative journey. This isn't just the story of a man and his mission, it's the story of a community coming together to support a shared vision for a sustainable future.
