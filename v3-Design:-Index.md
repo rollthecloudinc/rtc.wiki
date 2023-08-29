@@ -3,7 +3,7 @@
 
 Welcome to Roll The Cloud Inc., where we are pioneering the future of eco-friendly digital development. We are more than just a company; we are a collective of innovative thinkers dedicated to reshaping the digital landscape. Our primary tool in this mission is ClimateAware.eco, an innovative platform designed to democratize web and app development. By making it accessible, user-friendly, and most importantly, eco-friendly, we are working towards a more sustainable future for the digital world. Our team is made up of experts in development, marketing, and customer service, all committed to providing the best experience for our users. Together, we strive to make a difference, one line of code at a time.
 
-## What we Offer
+## Join the Cause
 ### Our Offerings for a Greener Digital Future
 
 At Roll The Cloud Inc., we offer a unique blend of affordability, user-friendliness, and eco-consciousness. With our groundbreaking platform, ClimateAware.eco, we facilitate rapid, low code web and app development, making digital creativity accessible to everyone. But we don't stop at just providing a platform. We ensure that each user has the support they need through comprehensive customer support and educational resources. Whether you're a small business owner, a start-up pioneer, a non-profit organizer, or an individual with a vision, our platform is designed to empower you to bring your digital projects to life while keeping our planet in mind.
