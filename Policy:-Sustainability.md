@@ -1,5 +1,3 @@
-Sustainability Policy for Non-Profit Charity in the Environmental Climate Change Sector
-
 Policy Objective:
 Our organization is committed to promoting a sustainable future by actively addressing climate change. Our objective is to implement sustainable practices in our operations and to raise awareness about the significance of sustainability in combating climate change. This policy outlines our commitment towards creating an environmentally-friendly, climate-aware Platform as a Service (PaaS).
 
